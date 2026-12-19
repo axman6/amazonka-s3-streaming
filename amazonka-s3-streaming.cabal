@@ -1,5 +1,5 @@
 name:                amazonka-s3-streaming
-version:             2.1.0.0
+version:             2.0.0.1
 synopsis:            Provides conduits to upload data to S3 using the Multipart API
 description:         Provides a conduit based streaming interface and a concurrent interface to
                      uploading data to S3 using the Multipart API. Also provides method to upload
@@ -14,7 +14,7 @@ category:            Network, AWS, Cloud, Distributed Computing
 build-type:          Simple
 extra-source-files:  README.md, Changelog.md
 cabal-version:       >=1.10
-tested-with:         GHC ==9.14.2 || ==9.12.5 || ==9.10.3 || ==9.8.4 || ==9.6.7
+tested-with:         GHC ==9.14.2 || ==9.12.4 || ==9.10.3 || ==9.8.4 || ==9.6.7
 
 
 library

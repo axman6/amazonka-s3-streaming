@@ -1,5 +1,8 @@
 # Changelog - amazonka-s3-streaming
 
+## 2.0.0.1
+ - Allow amazonka 2.1, amazonka-s3 2.1 and http-client-tls 0.4
+
 ## 2.0.0.0
  - Update all the things for Amazonka-2.0 - Thanks to @endgame, @domenkozar, @koterpillar, @mpickering, @jhrcek, @roberth for your patience and input to the process (over the years...)
 
